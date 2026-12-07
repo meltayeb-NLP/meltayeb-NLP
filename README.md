@@ -11,9 +11,12 @@ I work where linguistics meets machine learning. I have an MPhil in Linguistics 
 - **Linguistic analysis:** corpus linguistics, morphology, syntax and semantics, applied to real text data
 - **Data work:** extracting, validating and modelling data in Python for market intelligence reporting
 
-### Currently building
+### Projects
 
-- Notebooks applying linguistic analysis and NLP to open corpora
+- **[Zipf's Law in Literary English](https://github.com/meltayeb-NLP/zipf-analysis)**: word-frequency distributions in seven classic texts, estimated by maximum likelihood, with Zipf–Mandelbrot, Heaps' law and a random-text control
+- **[Finding Collocations](https://github.com/meltayeb-NLP/collocation-analysis)**: four association measures implemented from scratch on the Brown Corpus, part-of-speech filtering, and a *make* vs *do* case study
+- **[Measuring Readability](https://github.com/meltayeb-NLP/readability-analysis)**: six readability formulas, where they break, and a scikit-learn genre classifier (90% accuracy vs 79% for Flesch–Kincaid alone)
+- **[Sentiment Analysis of Movie Reviews](https://github.com/meltayeb-NLP/sentiment-analysis)**: lexicons vs machine learning, learning curves, and an error analysis of what bag-of-words models miss
 
 ### Tools
 
